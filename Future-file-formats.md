@@ -12,12 +12,12 @@ The goal of FoxLib is to be able to read and write every Fox Engine data format.
 9. grxla
 10. obr
 11. obrb
-~~12. vfx (fx_tpp_splbrdwng01_s1.vfx exists in fox2 and binary format)~~
+12. ~~vfx (fx_tpp_splbrdwng01_s1.vfx exists in fox2 and binary format)~~
 
 # Formats most urgently wanted
 1. fcnp
 2. frdv
-~~3. vfx~~
+3. ~~vfx~~
 4. geom/geoms
 5. htre (terrain import/export)
 6. tre2 (terrain import/export)
