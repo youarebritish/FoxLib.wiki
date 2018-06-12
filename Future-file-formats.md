@@ -2,6 +2,7 @@ The goal of FoxLib is to be able to read and write every Fox Engine data format.
 
 # Formats reversed but currently without tooling
 1. nta
+2. vfx
 
 # Formats easiest to reverse
 1. tcvp (almost trivial)
