@@ -1,5 +1,8 @@
 The goal of FoxLib is to be able to read and write every Fox Engine data format. Here is a bounty list of file formats to consider supporting in the near future, ranked by ease of reversing and need for modding.
 
+# Formats reversed but currently without tooling
+1. nta
+
 # Formats easiest to reverse
 1. tcvp (almost trivial)
 2. ladb (exists in non-binary format in GZ)
@@ -21,6 +24,6 @@ The goal of FoxLib is to be able to read and write every Fox Engine data format.
 4. geom/geoms
 5. htre (terrain import/export)
 6. tre2 (terrain import/export)
-7. nav2/nta
+7. nav2
 8. fstb (for custom levels)
 9. twpf (for custom levels)
