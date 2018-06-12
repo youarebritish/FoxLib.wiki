@@ -1,8 +1,8 @@
 The goal of FoxLib is to be able to read and write every Fox Engine data format. Here is a bounty list of file formats to consider supporting in the near future, ranked by ease of reversing and need for modding.
 
 # Formats reversed but currently without tooling
-1. nta
-2. vfx
+1. [nta](https://metalgearmodding.wikia.com/wiki/NTA)
+2. [vfx](https://metalgearmodding.wikia.com/wiki/VFX)
 
 # Formats easiest to reverse
 1. tcvp (almost trivial)
