@@ -23,8 +23,8 @@ The goal of FoxLib is to be able to read and write every Fox Engine data format.
 2. frdv
 3. ~~vfx~~
 4. geom/geoms
-5. htre (terrain import/export)
-6. tre2 (terrain import/export)
+5. ~~htre (terrain import/export)~~
+6. ~~tre2 (terrain import/export)~~
 7. nav2
-8. fstb (for custom levels)
+8. ~~fstb (for custom levels)~~
 9. twpf (for custom levels)
